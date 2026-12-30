@@ -1,0 +1,23 @@
+/* 部屋の種類ごとの色。種類の意味は README にある */
+.classroom {
+  fill: #d5e6f7;
+}
+.facility {
+  fill: #dcefd6;
+}
+.office {
+  fill: #fffdf5;
+}
+.stairs,
+.elevator {
+  fill: #ddd6e8;
+}
+.restroom {
+  fill: #f8dcd8;
+}
+.space {
+  fill: #fbeec2;
+}
+.other {
+  fill: #e2ded6;
+}

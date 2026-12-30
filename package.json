@@ -1,0 +1,25 @@
+{
+  "name": "fun-map",
+  "private": true,
+  "type": "module",
+  "description": "公立はこだて未来大学の学内マップのデータ (非公式)",
+  "license": "CC-BY-4.0",
+  "author": "funmary (https://github.com/funmary-app)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funmary-app/fun-map.git"
+  },
+  "packageManager": "pnpm@12.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "layia check --deny-warnings maps/main.layia maps/research.layia",
+    "format": "layia format maps/main.layia maps/research.layia",
+    "format:check": "layia format --check maps/main.layia maps/research.layia",
+    "draw": "layia draw --output images maps/main.layia maps/research.layia"
+  },
+  "devDependencies": {
+    "layia": "^1.0.0"
+  }
+}

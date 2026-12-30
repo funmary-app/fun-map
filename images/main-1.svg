@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="layia" viewBox="-0.96 -0.96 49.92 29.6019" lang="ja" fill-rule="evenodd" role="img"><title>本部棟 1 階</title><style>.layia {
+  --layia-background: #ffffff;
+  --layia-floor: #f1ece4;
+  --layia-room: #fffdf9;
+  --layia-wall: #8a7f72;
+  --layia-door: #b3703f;
+  --layia-window: #7fb2cc;
+  --layia-point: #b3703f;
+  --layia-text: #35302a;
+  background: var(--layia-background);
+  font-family: system-ui, sans-serif;
+}
+.layia path, .layia line, .layia circle { vector-effect: non-scaling-stroke; }
+.layia-outline { fill: var(--layia-floor); stroke: var(--layia-wall); stroke-width: 1.5px; }
+.layia-room { fill: var(--layia-room); stroke: var(--layia-wall); stroke-width: 1px; }
+.layia-door { fill: none; stroke: var(--layia-door); stroke-width: 3px; stroke-linecap: round; }
+.layia-window { fill: none; stroke: var(--layia-window); stroke-width: 3px; }
+.layia-point { fill: var(--layia-point); stroke: var(--layia-background); stroke-width: 1px; }
+.layia-name { fill: var(--layia-text); stroke: none; text-anchor: middle; }
+.layia-point &gt; .layia-name { stroke: var(--layia-background); stroke-width: 0.2em; stroke-linejoin: round; paint-order: stroke; }</style><style>/* 部屋の種類ごとの色。種類の意味は README にある */
+.classroom {
+  fill: #d5e6f7;
+}
+.facility {
+  fill: #dcefd6;
+}
+.office {
+  fill: #fffdf5;
+}
+.stairs,
+.elevator {
+  fill: #ddd6e8;
+}
+.restroom {
+  fill: #f8dcd8;
+}
+.space {
+  fill: #fbeec2;
+}
+.other {
+  fill: #e2ded6;
+}
+</style>
+<path class="layia-outline" d="M40,0L48,0L48,27L0,27L0,7L40,7Z"/>
+<g class="layia-room other" data-line="17"><path d="M40,0L48,0L48,7L40,7Z"/></g>
+<g class="layia-room other" data-line="18"><path d="M40,7L42,7L42,10L40,10Z"/></g>
+<g class="layia-room other" data-line="19"><path d="M42,7L48,7L48,11L42,11Z"/></g>
+<g class="layia-room office" data-line="23"><path d="M2,8L4,8L4,10L2,10Z"/><text class="layia-name" x="3" y="9" font-size="0.9778"><tspan x="3" dy="0.36em">155</tspan></text></g>
+<g class="layia-room office" data-line="23"><path d="M4,8L6,8L6,10L4,10Z"/><text class="layia-name" x="5" y="9" font-size="0.9778"><tspan x="5" dy="0.36em">154</tspan></text></g>
+<g class="layia-room office" data-line="23"><path d="M6,8L8,8L8,10L6,10Z"/><text class="layia-name" x="7" y="9" font-size="0.9778"><tspan x="7" dy="0.36em">153</tspan></text></g>
+<g class="layia-room office" data-line="23"><path d="M8,8L10,8L10,10L8,10Z"/><text class="layia-name" x="9" y="9" font-size="0.9778"><tspan x="9" dy="0.36em">152</tspan></text></g>
+<g class="layia-room office" data-line="23"><path d="M10,8L12,8L12,10L10,10Z"/><text class="layia-name" x="11" y="9" font-size="0.9778"><tspan x="11" dy="0.36em">151</tspan></text></g>
+<g class="layia-room restroom" data-line="25"><path d="M13,8L16,8L16,14L13,14Z"/></g>
+<g class="layia-room other" data-line="26"><path d="M16,8L18,8L18,10L16,10Z"/></g>
+<g class="layia-room office" data-line="27"><path d="M18,8L20,8L20,10L18,10Z"/><text class="layia-name" x="19" y="9" font-size="0.9778"><tspan x="19" dy="0.36em">150</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M20,8L22,8L22,10L20,10Z"/><text class="layia-name" x="21" y="9" font-size="0.9778"><tspan x="21" dy="0.36em">149</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M22,8L24,8L24,10L22,10Z"/><text class="layia-name" x="23" y="9" font-size="0.9778"><tspan x="23" dy="0.36em">148</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M24,8L26,8L26,10L24,10Z"/><text class="layia-name" x="25" y="9" font-size="0.9778"><tspan x="25" dy="0.36em">147</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M26,8L28,8L28,10L26,10Z"/><text class="layia-name" x="27" y="9" font-size="0.9778"><tspan x="27" dy="0.36em">146</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M28,8L30,8L30,10L28,10Z"/><text class="layia-name" x="29" y="9" font-size="0.9778"><tspan x="29" dy="0.36em">145</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M30,8L32,8L32,10L30,10Z"/><text class="layia-name" x="31" y="9" font-size="0.9778"><tspan x="31" dy="0.36em">144</tspan></text></g>
+<g class="layia-room office" data-line="27"><path d="M32,8L34,8L34,10L32,10Z"/><text class="layia-name" x="33" y="9" font-size="0.9778"><tspan x="33" dy="0.36em">143</tspan></text></g>
+<g class="layia-room restroom" data-line="28"><path d="M34,8L36,8L36,10L34,10Z"/></g>
+<g class="layia-room restroom" data-line="30"><path d="M37,8L40,8L40,10L37,10Z"/></g>
+<g class="layia-room other" data-line="32"><path d="M1,8L2,8L2,14L1,14Z"/></g>
+<g class="layia-room office" data-line="34"><path d="M2,10L4,10L4,14L2,14Z"/><text class="layia-name" x="3" y="12" font-size="0.9778"><tspan x="3" dy="0.36em">135</tspan></text></g>
+<g class="layia-room office" data-line="34"><path d="M4,10L6,10L6,14L4,14Z"/><text class="layia-name" x="5" y="12" font-size="0.9778"><tspan x="5" dy="0.36em">134</tspan></text></g>
+<g class="layia-room office" data-line="34"><path d="M6,10L8,10L8,14L6,14Z"/><text class="layia-name" x="7" y="12" font-size="0.9778"><tspan x="7" dy="0.36em">133</tspan></text></g>
+<g class="layia-room office" data-line="34"><path d="M8,10L10,10L10,14L8,14Z"/><text class="layia-name" x="9" y="12" font-size="0.9778"><tspan x="9" dy="0.36em">132</tspan></text></g>
+<g class="layia-room office" data-line="34"><path d="M10,10L12,10L12,14L10,14Z"/><text class="layia-name" x="11" y="12" font-size="0.9778"><tspan x="11" dy="0.36em">131</tspan></text></g>
+<g class="layia-room stairs" data-line="36"><path d="M16,10L18,10L18,14L16,14Z"/></g>
+<g class="layia-room office" data-line="37"><path d="M18,10L20,10L20,14L18,14Z"/><text class="layia-name" x="19" y="12" font-size="0.9778"><tspan x="19" dy="0.36em">130</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M20,10L22,10L22,14L20,14Z"/><text class="layia-name" x="21" y="12" font-size="0.9778"><tspan x="21" dy="0.36em">129</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M22,10L24,10L24,14L22,14Z"/><text class="layia-name" x="23" y="12" font-size="0.9778"><tspan x="23" dy="0.36em">128</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M24,10L26,10L26,14L24,14Z"/><text class="layia-name" x="25" y="12" font-size="0.9778"><tspan x="25" dy="0.36em">127</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M26,10L28,10L28,14L26,14Z"/><text class="layia-name" x="27" y="12" font-size="0.9778"><tspan x="27" dy="0.36em">126</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M28,10L30,10L30,14L28,14Z"/><text class="layia-name" x="29" y="12" font-size="0.9778"><tspan x="29" dy="0.36em">125</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M30,10L32,10L32,14L30,14Z"/><text class="layia-name" x="31" y="12" font-size="0.9778"><tspan x="31" dy="0.36em">124</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M32,10L34,10L34,14L32,14Z"/><text class="layia-name" x="33" y="12" font-size="0.9778"><tspan x="33" dy="0.36em">123</tspan></text></g>
+<g class="layia-room office" data-line="37"><path d="M34,10L36,10L36,14L34,14Z"/><text class="layia-name" x="35" y="12" font-size="0.9778"><tspan x="35" dy="0.36em">122</tspan></text></g>
+<g class="layia-room other" data-line="39"><path d="M37,10L38,10L38,14L37,14Z"/></g>
+<g class="layia-room office" data-line="40"><path d="M38,10L40,10L40,14L38,14Z"/><text class="layia-name" x="39" y="12" font-size="0.9778"><tspan x="39" dy="0.36em">121</tspan></text></g>
+<g class="layia-room stairs" data-line="41"><path d="M40,10L42,10L42,14L40,14Z"/></g>
+<g class="layia-room facility" data-line="45"><path d="M42,11L48,11L48,27L42,27Z"/><text class="layia-name" x="45" y="19" font-size="1.152"><tspan x="45" dy="0.36em">食堂</tspan></text></g>
+<g class="layia-room other" data-line="46"><path d="M0,15L12,15L12,21L0,21Z"/></g>
+<g class="layia-room classroom" data-line="47"><path d="M0,21L12,21L12,27L0,27Z"/><text class="layia-name" x="6" y="24" font-size="1.152"><tspan x="6" dy="0.36em">アトリエ</tspan></text></g>
+<g class="layia-room other" data-line="48"><path d="M18,15L36,15L36,18L18,18Z"/></g>
+<g class="layia-room elevator" data-line="49"><path d="M38,16L40,16L40,18L38,18Z"/><text class="layia-name" x="39" y="17" font-size="1.152"><tspan x="39" dy="0.36em">EV</tspan></text></g>
+<g class="layia-room space" data-line="52"><path d="M21,21A2.5,2.5 0 0 1 21,26A2.5,2.5 0 0 1 21,21Z"/><text class="layia-name" x="21" y="23.5" font-size="0.4583"><tspan x="21" dy="-0.24em">プレゼンテーション</tspan><tspan x="21" dy="1.2em">ベイ B</tspan></text></g>
+<g class="layia-room space" data-line="53"><path d="M27,21A2.5,2.5 0 0 1 27,26A2.5,2.5 0 0 1 27,21Z"/><text class="layia-name" x="27" y="23.5" font-size="0.4583"><tspan x="27" dy="-0.24em">プレゼンテーション</tspan><tspan x="27" dy="1.2em">ベイ G</tspan></text></g>
+<g class="layia-room space" data-line="54"><path d="M33,21A2.5,2.5 0 0 1 33,26A2.5,2.5 0 0 1 33,21Z"/><text class="layia-name" x="33" y="23.5" font-size="0.4583"><tspan x="33" dy="-0.24em">プレゼンテーション</tspan><tspan x="33" dy="1.2em">ベイ R</tspan></text></g>
+<g class="layia-point entrance" data-line="56"><circle cx="39" cy="26" r="0.384"/><text class="layia-name" x="39" y="27.129" font-size="0.9216"><tspan x="39" dy="0.36em">出入口</tspan></text></g>
+</svg>

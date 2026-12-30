@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# 地図から作り直す図なので、行ごとの差分を出さない
+*.svg -diff
+# GitHub の言語の判定 (Linguist) では SVG は data の種類で、そのままでは言語の割合に数えられないので、数えるように指定する
+*.svg linguist-detectable

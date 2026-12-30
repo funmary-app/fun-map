@@ -201,7 +201,7 @@ floor 4 [本部棟 4 階] {
   outline at 36,37 2x7
   outline at 38,42 2x2
   outline at 12,44 26x1
-  outline at 12,45 shape 0,0 2,0 4,11 0,11
+  outline at 12,45 shape 0,0 2,0 4,9 0,9
   outline at 36,45 2x11
   outline at 38,52 2x4
   outline at 40,54 2x2
@@ -272,7 +272,7 @@ floor 4 [本部棟 4 階] {
   [] at 14,42 2x2 .stairs
   [] at 38,42 2x2 .stairs
   // 通路に接する北の端が細く、東の辺が斜めになっている
-  [デルタ{wrap}ビスタ] at 12,45 shape 0,0 2,0 4,11 0,11 .facility { name at 0,5 3x6 }
+  [デルタ{wrap}ビスタ] at 12,45 shape 0,0 2,0 4,9 0,9 .facility { name at 0,4 3x5 }
   [EV] at 38,52 2x2 .elevator
   [講堂] at 42,44 6x12 .facility
 }

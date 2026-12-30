@@ -20,6 +20,6 @@
     "draw": "layia draw --output images maps/main.layia maps/research.layia"
   },
   "devDependencies": {
-    "layia": "^1.0.0"
+    "layia": "^1.1.0"
   }
 }

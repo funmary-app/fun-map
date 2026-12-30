@@ -186,16 +186,16 @@ importers:
   .:
     devDependencies:
       layia:
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.1.0
+        version: 1.1.0
 
 packages:
 
-  layia@1.0.0:
-    resolution: {integrity: sha512-AsSpcOc4aiGWW5mMUHb6kCgCdIVVYvmKaHqiJBEecBuQu9d4TgC+sxFc3bamdg6oul7v9dmmBTcxcrSzc22YAg==}
+  layia@1.1.0:
+    resolution: {integrity: sha512-yKRcVLWbDYRQtP3Sl9WY4y+dxJ7FAXe4fnwq7aU+DN2DN0/Ru1z7bDmEzuU+3+mDtdHfDvVUFNtV+WKGeeFaMQ==}
     engines: {node: '>=22'}
     hasBin: true
 
 snapshots:
 
-  layia@1.0.0: {}
+  layia@1.1.0: {}
